@@ -1,8 +1,3 @@
-class Kitob:
-    def __init__(self, nomi, muallifi):
-        self.nomi = nomi
-        self.muallifi = muallifi
-
 class Oquvchi:
     def __init__(self, ism, familiya, sinfi, kitob):
         self.ism = ism
@@ -24,3 +19,6 @@ oquvchi3 = Oquvchi("Javohir", "Abdullayev", "9A", kitob3)
 print(oquvchi1.malumoti())
 print(oquvchi2.malumoti())
 print(oquvchi3.malumoti())
+
+
+
